@@ -30,6 +30,12 @@
     "node": ">=22"
   },
   "overrides": {
-    "serialize-javascript": "^7.1.1"
+    "serialize-javascript": "^7.1.1",
+    "mocha": {
+      "minimatch": "^11.0.8",
+      "glob": "^14.0.6",
+      "diff": "^8.0.3"
+    },
+    "zod": "^4.6.6"
   }
 }
